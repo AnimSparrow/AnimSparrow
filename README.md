@@ -82,7 +82,7 @@ write-ups because methodology beats copy-paste. The TryHackMe and Credly section
 <!-- THM:START -->
 <p align="center">
   <a href="https://tryhackme.com/p/Animsparrow">
-    <img src="assets/thm_badge.svg?v=130eca78" alt="TryHackMe stats"/>
+    <img src="assets/thm_badge.svg?v=4f4bdf1d" alt="TryHackMe stats"/>
   </a>
 </p>
 <!-- THM:END -->
